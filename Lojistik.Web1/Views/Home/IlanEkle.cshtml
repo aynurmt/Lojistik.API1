@@ -1,0 +1,70 @@
+﻿@model Lojistik.Web1.Models.IlanViewModel
+
+@{
+    ViewData["Title"] = "Yeni İlan Ekle";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="m-0">📋 Yeni Lojistik İlanı Oluştur</h4>
+                </div>
+                <div class="card-body p-4">
+
+                    @if (!ViewData.ModelState.IsValid)
+                    {
+                        <div class="alert alert-danger" asp-validation-summary="All"></div>
+                    }
+
+                    <form action="/Home/IlanEkle" method="post">
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">İlan Başlığı</label>
+                            <input type="text" name="Baslik" class="form-control" placeholder="Örn: Acil Komple Taşımacılık" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Açıklama</label>
+                            <textarea name="Aciklama" class="form-control" rows="3" placeholder="Yük detayları, araç tipi vb..."></textarea>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Nereden (Kalkış)</label>
+                                <input type="text" name="Nereden" class="form-control" placeholder="Şehir" required />
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Nereye (Varış)</label>
+                                <input type="text" name="Nereye" class="form-control" placeholder="Şehir" required />
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Navlun Fiyatı (₺)</label>
+                                <input type="number" step="0.01" name="Fiyat" class="form-control" placeholder="0.00" required />
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Kategori</label>
+                                <select name="Kategori" class="form-select" required>
+                                    <option value="Karayolu">Karayolu</option>
+                                    <option value="Denizyolu">Denizyolu</option>
+                                    <option value="Demiryolu">Demiryolu</option>
+                                    <option value="Havayolu">Havayolu</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="d-flex justify-content-between mt-4">
+                            <a href="/Home/Index" class="btn btn-outline-secondary">❌ İptal Et</a>
+                            <button type="submit" class="btn btn-success px-4">💾 İlanı Yayınla</button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

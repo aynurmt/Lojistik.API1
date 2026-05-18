@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lojistik.API1", "Lojistik.API1\Lojistik.API1.csproj", "{FCDDEFDF-9FC3-4AD9-AC24-F09CA9DE68AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lojistik.Web1", "Lojistik.Web1\Lojistik.Web1.csproj", "{DCAF2734-3C34-4941-934D-9206F462885B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FCDDEFDF-9FC3-4AD9-AC24-F09CA9DE68AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCDDEFDF-9FC3-4AD9-AC24-F09CA9DE68AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCDDEFDF-9FC3-4AD9-AC24-F09CA9DE68AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCDDEFDF-9FC3-4AD9-AC24-F09CA9DE68AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCAF2734-3C34-4941-934D-9206F462885B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCAF2734-3C34-4941-934D-9206F462885B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCAF2734-3C34-4941-934D-9206F462885B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCAF2734-3C34-4941-934D-9206F462885B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6CFAFB7D-DC87-45DA-9F1E-B1DC9DF0B973}
+	EndGlobalSection
+EndGlobal

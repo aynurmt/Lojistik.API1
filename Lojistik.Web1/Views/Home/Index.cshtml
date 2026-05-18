@@ -1,0 +1,51 @@
+﻿@model List<Lojistik.Web1.Models.IlanViewModel>
+@{
+    ViewData["Title"] = "İlan Listesi";
+}
+
+<div class="card shadow-sm mt-4">
+    <div class="card-header bg-white d-flex justify-content-between">
+        <h5 class="text-primary">📦 Lojistik İlanları</h5>
+        <a href="/Home/IlanEkle" class="btn btn-success btn-sm">+ Yeni İlan</a>
+    </div>
+    <div class="card-body p-0">
+        <table class="table table-hover mb-0">
+            <thead>
+                <tr>
+                    <th>#ID</th>
+                    <th>Başlık</th>
+                    <th>Güzergah</th>
+                    <th>Fiyat</th>
+                    <th class="text-center">İşlem</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var ilan in Model)
+                    {
+                        <tr>
+                            @* DİKKAT: Hepsi büyük harf oldu *@
+                            <td>@ilan.ID</td>
+                            <td>
+                                <strong>@ilan.Baslik</strong><br />
+                                <small class="text-muted">@ilan.Kategori</small>
+                            </td>
+                            <td>@ilan.Nereden ➡️ @ilan.Nereye</td>
+                            <td class="fw-bold">@ilan.Fiyat.ToString("N2") ₺</td>
+                            <td class="text-center">
+                                <a href="/Home/IlanSil/@ilan.ID" class="btn btn-danger btn-sm" onclick="return confirm('Silinsin mi?')">Sil</a>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="5" class="text-center py-4">Gösterilecek ilan bulunamadı.</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
